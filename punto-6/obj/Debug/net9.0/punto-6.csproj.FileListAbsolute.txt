@@ -1,0 +1,14 @@
+D:\bootcampDEv\clase 4\punto-1\punto-6\bin\Debug\net9.0\punto-6.exe
+D:\bootcampDEv\clase 4\punto-1\punto-6\bin\Debug\net9.0\punto-6.deps.json
+D:\bootcampDEv\clase 4\punto-1\punto-6\bin\Debug\net9.0\punto-6.runtimeconfig.json
+D:\bootcampDEv\clase 4\punto-1\punto-6\bin\Debug\net9.0\punto-6.dll
+D:\bootcampDEv\clase 4\punto-1\punto-6\bin\Debug\net9.0\punto-6.pdb
+D:\bootcampDEv\clase 4\punto-1\punto-6\obj\Debug\net9.0\punto-6.GeneratedMSBuildEditorConfig.editorconfig
+D:\bootcampDEv\clase 4\punto-1\punto-6\obj\Debug\net9.0\punto-6.AssemblyInfoInputs.cache
+D:\bootcampDEv\clase 4\punto-1\punto-6\obj\Debug\net9.0\punto-6.AssemblyInfo.cs
+D:\bootcampDEv\clase 4\punto-1\punto-6\obj\Debug\net9.0\punto-6.csproj.CoreCompileInputs.cache
+D:\bootcampDEv\clase 4\punto-1\punto-6\obj\Debug\net9.0\punto-6.dll
+D:\bootcampDEv\clase 4\punto-1\punto-6\obj\Debug\net9.0\refint\punto-6.dll
+D:\bootcampDEv\clase 4\punto-1\punto-6\obj\Debug\net9.0\punto-6.pdb
+D:\bootcampDEv\clase 4\punto-1\punto-6\obj\Debug\net9.0\punto-6.genruntimeconfig.cache
+D:\bootcampDEv\clase 4\punto-1\punto-6\obj\Debug\net9.0\ref\punto-6.dll
